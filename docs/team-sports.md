@@ -16,7 +16,7 @@ Open **Compete → Team sports**. All seven sports share the club, roster approv
 
 Positions and dominant-side labels also follow the selected sport. Profiles, appearances, squad rankings and format filters remain separate for each sport. Baseball participation counts whole innings participated in, not fractional innings pitched. Statistics are team-recorded, not independently verified or a personal ability rating.
 
-The authoritative catalog is `config/sports.json`, shared by backend validation and frontend controls. `Volleyball` is the canonical name; the backend accepts the `Volley-Ball` spelling too. Registration filters starting-sport choices by team/individual interest and saves the preference without restricting future roles.
+The authoritative catalog is `frontend/lib/sports.json`, shared by backend validation and frontend controls. `Volleyball` is the canonical name; the backend accepts the `Volley-Ball` spelling too. Registration filters starting-sport choices by team/individual interest and saves the preference without restricting future roles.
 
 ## Club and match workflow
 

@@ -1,6 +1,6 @@
 # Individual sports and disciplines
 
-Under **Compete → Individual sports**, select a sport and discipline/event before creating a match, viewing rankings, or recording a performance. The shared catalog (`config/sports.json`) powers registration, profile participation, match rules, feed post categories and community categories.
+Under **Compete → Individual sports**, select a sport and discipline/event before creating a match, viewing rankings, or recording a performance. The shared catalog (`frontend/lib/sports.json`) powers registration, profile participation, match rules, feed post categories and community categories.
 
 | Sport        | Supported disciplines                                                                                                                                                       |
 | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

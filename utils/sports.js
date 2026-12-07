@@ -1,4 +1,4 @@
-const catalog = require("../config/sports.json");
+const catalog = require("../frontend/lib/sports.json");
 const teamSports = Object.keys(catalog.team);
 const allSports = [...catalog.individual, ...teamSports];
 const normalizeSport = (value) => {
