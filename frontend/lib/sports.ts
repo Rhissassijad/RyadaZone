@@ -1,4 +1,4 @@
-import catalog from "../../config/sports.json";
+import catalog from "./sports.json";
 export const TEAM_SPORTS = Object.keys(catalog.team);
 export const INDIVIDUAL_SPORTS = catalog.individual;
 export const ALL_SPORTS = [...INDIVIDUAL_SPORTS, ...TEAM_SPORTS];
